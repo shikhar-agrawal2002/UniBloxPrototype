@@ -1,0 +1,5 @@
+{
+  "name": "AI Mapping Copilot",
+  "description": "Intelligent schema mapping tool for insurance operations using Gemini 2.5 Flash to automatically map messy source data to canonical fields with confidence scoring and auditability.",
+  "requestFramePermissions": []
+}
